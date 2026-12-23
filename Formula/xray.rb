@@ -9,25 +9,25 @@ class Xray < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-macos-arm64-v8a.zip"
-      sha256 "233f0c66681cd0726f81a6b2b6ed6a5710869e312047b522e46ed53035bebd26" # macos-arm64
+      url "https://github.com/XTLS/Xray-core/releases/download/v26.12.22/Xray-macos-arm64-v8a.zip"
+      sha256 "c3557df4142391c5d10e9f05ef35bd7ed5ea0bb6e6d847eeb03ec350db2f130d" # macos-arm64
     end
 
     on_intel do
-      url "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-macos-64.zip"
-      sha256 "488963e676e06f5e48547f9dd38116aaca8de4234959b4272ae8f284e658dfd0" # macos-x86_64
+      url "https://github.com/XTLS/Xray-core/releases/download/v26.12.22/Xray-macos-64.zip"
+      sha256 "feb840618e02b5df981a920f19b00222c5ff939dfde8e56ac2f7b2cf5a91e6da" # macos-x86_64
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-arm64-v8a.zip"
-      sha256 "64ed6858982a7f5eb85d88b811089063bd4f17561f4c8f44e0f1dc8e6f6430be" # linux-arm64
+      url "https://github.com/XTLS/Xray-core/releases/download/v26.12.22/Xray-linux-arm64-v8a.zip"
+      sha256 "8285bb6947cd549abdee391ec022860bdf1230a410b4fc57bd2ecbedbe9c4bd6" # linux-arm64
     end
 
     on_intel do
-      url "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-64.zip"
-      sha256 "b651f7e1d9966ee2c1b1ee1bf8b52c72771824d3065dce96bbc8bcc19ed95f82" # linux-x86_64
+      url "https://github.com/XTLS/Xray-core/releases/download/v26.12.22/Xray-linux-64.zip"
+      sha256 "70d9c5eaee8950b117c1a00ee118ae1e65d3bfd4217c7447a4b37b0cb9d7d34e" # linux-x86_64
     end
   end
 
